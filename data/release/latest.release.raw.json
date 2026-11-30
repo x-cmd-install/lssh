@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 182731086,
       "digest": "sha256:7fda4873d103c91881c300d84673d917866495187486cfdecbe52dfc106b5597",
-      "download_count": 71,
+      "download_count": 72,
       "created_at": "2026-04-26T12:51:22Z",
       "updated_at": "2026-04-26T12:51:27Z",
       "browser_download_url": "https://github.com/blacknon/lssh/releases/download/v0.10.0/lssh-complete_0.10.0_linux_amd64.tar.gz"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 11851522,
       "digest": "sha256:0539dc36e03793826cfe0e368cb5509872e11846eb0228bd13929270f56929e2",
-      "download_count": 88,
+      "download_count": 89,
       "created_at": "2026-04-26T12:51:26Z",
       "updated_at": "2026-04-26T12:51:27Z",
       "browser_download_url": "https://github.com/blacknon/lssh/releases/download/v0.10.0/lssh-monitor_0.10.0_linux_amd64.tar.gz"
@@ -1327,7 +1327,7 @@
       "state": "uploaded",
       "size": 110131690,
       "digest": "sha256:72db7b5beb8a7750e3c69bac2dfb528ab2444ddd0efabfe4674cefe4865d3a96",
-      "download_count": 10,
+      "download_count": 11,
       "created_at": "2026-04-26T12:51:34Z",
       "updated_at": "2026-04-26T12:51:38Z",
       "browser_download_url": "https://github.com/blacknon/lssh/releases/download/v0.10.0/lssh_0.10.0_amd64.deb"
@@ -1471,7 +1471,7 @@
       "state": "uploaded",
       "size": 92060208,
       "digest": "sha256:324b6576c712777d2cb59f29f2b753bfd851cb71b1717a5990c59974d627e618",
-      "download_count": 30,
+      "download_count": 31,
       "created_at": "2026-04-26T12:51:35Z",
       "updated_at": "2026-04-26T12:51:38Z",
       "browser_download_url": "https://github.com/blacknon/lssh/releases/download/v0.10.0/lssh_0.10.0_windows_amd64.zip"
