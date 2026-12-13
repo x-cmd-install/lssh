@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 332 · **Forks**: 33 · **Open issues**: 99 · **Contributors**: 5
+- **Stars**: 333 · **Forks**: 33 · **Open issues**: 99 · **Contributors**: 5
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-13 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-13 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-15 | 0 | 0 | 3 | 0 | 2 | 0 |
-| 360d | 2025-12-17 | 6 | 19 | 5 | 0 | 3 | 146 |
-| last720d | 2024-12-22 | 6 | 19 | 5 | 0 | 3 | 158 |
+| 30d | 2026-11-13 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-14 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-14 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-16 | 0 | 0 | 3 | 0 | 2 | 0 |
+| 360d | 2025-12-18 | 6 | 19 | 5 | 0 | 3 | 146 |
+| last720d | 2024-12-23 | 6 | 19 | 5 | 0 | 3 | 158 |
 
 ## Release assets
 
@@ -118,4 +118,4 @@ Install metadata for lssh lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T16:28:28Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:10:04Z._
