@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 11851522,
       "digest": "sha256:0539dc36e03793826cfe0e368cb5509872e11846eb0228bd13929270f56929e2",
-      "download_count": 112,
+      "download_count": 113,
       "created_at": "2026-04-26T12:51:26Z",
       "updated_at": "2026-04-26T12:51:27Z",
       "browser_download_url": "https://github.com/blacknon/lssh/releases/download/v0.10.0/lssh-monitor_0.10.0_linux_amd64.tar.gz"
@@ -1327,7 +1327,7 @@
       "state": "uploaded",
       "size": 110131690,
       "digest": "sha256:72db7b5beb8a7750e3c69bac2dfb528ab2444ddd0efabfe4674cefe4865d3a96",
-      "download_count": 14,
+      "download_count": 15,
       "created_at": "2026-04-26T12:51:34Z",
       "updated_at": "2026-04-26T12:51:38Z",
       "browser_download_url": "https://github.com/blacknon/lssh/releases/download/v0.10.0/lssh_0.10.0_amd64.deb"
@@ -1363,7 +1363,7 @@
       "state": "uploaded",
       "size": 122238595,
       "digest": "sha256:db3453cbc8aaf0c1b2f18825cc66c42cef6f8143103c36c9f0e0551b758954c5",
-      "download_count": 14,
+      "download_count": 15,
       "created_at": "2026-04-26T12:51:34Z",
       "updated_at": "2026-04-26T12:51:38Z",
       "browser_download_url": "https://github.com/blacknon/lssh/releases/download/v0.10.0/lssh_0.10.0_darwin_amd64.tar.gz"
@@ -1399,7 +1399,7 @@
       "state": "uploaded",
       "size": 112679530,
       "digest": "sha256:c8b7e8aa15bf1a39a9ca0fda5c1790a9754e00cf37ae58f119de0ec0c39e909b",
-      "download_count": 66,
+      "download_count": 67,
       "created_at": "2026-04-26T12:51:34Z",
       "updated_at": "2026-04-26T12:51:39Z",
       "browser_download_url": "https://github.com/blacknon/lssh/releases/download/v0.10.0/lssh_0.10.0_darwin_arm64.tar.gz"
@@ -1471,7 +1471,7 @@
       "state": "uploaded",
       "size": 92060208,
       "digest": "sha256:324b6576c712777d2cb59f29f2b753bfd851cb71b1717a5990c59974d627e618",
-      "download_count": 33,
+      "download_count": 34,
       "created_at": "2026-04-26T12:51:35Z",
       "updated_at": "2026-04-26T12:51:38Z",
       "browser_download_url": "https://github.com/blacknon/lssh/releases/download/v0.10.0/lssh_0.10.0_windows_amd64.zip"
