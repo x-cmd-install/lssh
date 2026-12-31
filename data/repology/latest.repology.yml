@@ -1,3 +1,15 @@
+- repo: aur
+  srcname: lssh
+  binname: lssh
+  visiblename: lssh
+  version: 0.4.3
+  origversion: 0.4.3-1
+  status: outdated
+  summary: Simple SSH server manager
+  maintainers:
+    - lecer@aur
+  licenses:
+    - Unlicense
 - repo: altsisyphus
   srcname: lssh
   binnames:
@@ -15,6 +27,18 @@
   categories:
     - Networking/Remote access
 - repo: aur
+  srcname: lssh-bin
+  binname: lssh-bin
+  visiblename: lssh-bin
+  version: 0.10.0
+  origversion: 0.10.0-1
+  status: newest
+  summary: A list-based SSH/SCP/SFTP client supporting single and parallel connections, local bashrc usage on remote machines, and advanced proxying
+  maintainers:
+    - dominiquini@aur
+  licenses:
+    - MIT
+- repo: vaur
   srcname: lssh
   binname: lssh
   visiblename: lssh
@@ -26,7 +50,7 @@
     - lecer@aur
   licenses:
     - Unlicense
-- repo: aur
+- repo: vaur
   srcname: lssh-bin
   binname: lssh-bin
   visiblename: lssh-bin
